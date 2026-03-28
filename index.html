@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>El mundo de Rosa</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #ffe6f0;
+}
+
+/* HEADER */
+header {
+  background: #ff66a3;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* MENU */
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* SECCIONES */
+.seccion {
+  display: none;
+  padding: 20px;
+}
+
+.activa {
+  display: block;
+}
+
+/* GALERIA */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.foto {
+  width: 200px;
+  background: white;
+  padding: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  border-radius: 10px;
+}
+
+.foto img, .foto video {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.foto p {
+  margin-top: 8px;
+  font-family: cursive;
+}
+
+/* CONTACTO */
+.contacto {
+  text-align: center;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌸 El mundo de Rosa</h1>
+  <nav>
+    <a onclick="mostrar('home')">Home</a>
+    <a onclick="mostrar('contacto')">Contacto</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div id="home" class="seccion activa">
+  <div class="galeria">
+
+    <!-- FOTO -->
+    <div class="foto">
+      <img src="foto1.jpg">
+      <p>Un momento especial 💕</p>
+    </div>
+
+    <!-- VIDEO -->
+    <div class="foto">
+      <video src="video1.mp4" controls></video>
+      <p>Recuerdo en video 🎥</p>
+    </div>
+
+    <!-- DUPLICÁ ESTO PARA MÁS -->
+    <div class="foto">
+      <img src="foto2.jpg">
+      <p>Otro recuerdo ✨</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- CONTACTO -->
+<div id="contacto" class="seccion">
+  <div class="contacto">
+    <h2>📞 Contacto</h2>
+    <p>Nombre: Rosa</p>
+    <p>Email: tuemail@gmail.com</p>
+    <p>Instagram: @tuusuario</p>
+  </div>
+</div>
+
+<script>
+function mostrar(seccion) {
+  document.getElementById("home").classList.remove("activa");
+  document.getElementById("contacto").classList.remove("activa");
+  document.getElementById(seccion).classList.add("activa");
+}
+</script>
+
+</body>
+</html>
